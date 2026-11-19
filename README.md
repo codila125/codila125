@@ -43,7 +43,7 @@
 ###
 
 ### 
-<img src="https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_Logo.svg" height="60" alt="aws logo"  />
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Amazon_Web_Services_Logo.svg/1280px-Amazon_Web_Services_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170912170050" height="60" alt="aws logo"  />
 
 ###
 
