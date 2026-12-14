@@ -1,81 +1,71 @@
 <div align="center">
 
-### 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="60" alt="python logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="60" alt="go logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg" height="60" alt="typescript logo"  />
-<img width="12" />
-<img src="https://rustacean.net/assets/rustacean-orig-noshadow.svg" height="60" alt="rust logo"  />
+# Prabesh Sagar Baral
 
-###
+**Builder · Open-source maintainer · Kathmandu, Nepal**
 
-### 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="60" alt="numpy logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="60" alt="pandas logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="60" alt="pytorch logo"  />
+I build tools I want to use — from keyboard control and terminal music players to
+blockchain infrastructure and small, useful web apps.
 
-###
+[Portfolio](https://psbaral.com.np/) · [GitHub](https://github.com/codila125)
 
-### 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="60" alt="tailwindcss logo"  />
-<img width="12" />
-<img src="https://tanstack.com/images/logos/logo-color-600.png" height="60" alt="tanstack logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="60" alt="fastapi logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="60" alt="node logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="60" alt="nextjs logo"  />
-
-###
-
-###
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain.svg" height="60" alt="postgresql logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="60" alt="mongodb logo"  />
-
-###
-
-### 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Amazon_Web_Services_Logo.svg/1280px-Amazon_Web_Services_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170912170050" height="60" alt="aws logo"  />
-
-###
-
-### 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="60" alt="docker logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" height="60" alt="vim logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="60" alt="linux logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bun/bun-original.svg" height="60" alt="bun logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="60" alt="postman logo"  />
-<img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="60" alt="jupyter logo"  />
-
-###
-
-###
-<a href="https://www.credly.com/badges/7e97b96b-3d3e-49ef-85b5-53cd30e3604f/public_url" target="_blank" rel="noopener">
-  <img src="aws-academy-graduate-cloud-foundations-training-bad.png" height="120" alt="AWS Academy Graduate - Cloud Foundations - Training Badge" />
-</a>
-<a href="https://www.credly.com/badges/8c055e7c-7c8c-4ee8-a382-becdeafce754/public_url" target="_blank" rel="noopener">
-  <img src="aws-academy-graduate-cloud-architecting-training-ba.png" height="120" alt="AWS Academy Graduate - Cloud Architecting - Training Badge" />
-</a>
 </div>
 
-###
+---
 
-###
-<picture>
-  <img src="https://pacman.abozanona.me?username=codila125" />
-</picture>
+## Featured projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**nova75**](https://github.com/codila125/nova75) | Open-source control for the AULA NOVA75 keyboard — screen, lighting, remaps, macros, live RGB | Rust |
+| [**foedus-blockchain**](https://github.com/codila125/foedus-blockchain) | Complete blockchain implementation: PoW consensus, UTXO model, smart contracts, CLI + REST API | Go |
+| [**musica**](https://github.com/codila125/musica) | Terminal music player with a retro cassette UI and Jellyfin/Subsonic support | Go |
+| [**np-calendar**](https://github.com/codila125/np-calendar) | Month calendar and `.ics` feeds for Nepali stock issues and NPL fixtures — auto-updated | Python |
+| [**skills**](https://github.com/codila125/skills) | Agent skills marketplace for Claude Code and Codex | Shell |
+| [**devanagari-mnist**](https://github.com/codila125/devanagari-mnist) | Handwritten Devanagari character recognition built from scratch with NumPy | Python |
+
+## Tech stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="44" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="44" alt="Go" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg" height="44" alt="TypeScript" />
+  <img src="https://rustacean.net/assets/rustacean-orig-noshadow.svg" height="44" alt="Rust" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="44" alt="Lua" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="44" alt="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="44" alt="Tailwind CSS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="44" alt="FastAPI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="44" alt="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain.svg" height="44" alt="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="44" alt="MongoDB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="44" alt="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="44" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="44" alt="Linux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neovim/neovim-original.svg" height="44" alt="Neovim" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="44" alt="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="44" alt="AWS" />
+</p>
+
+## GitHub activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=codila125&show_icons=true&hide_border=true&count_private=true" height="160" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codila125&layout=compact&hide_border=true" height="160" alt="Top languages" />
+</div>
+
+## Certifications
+
+<div align="center">
+  <a href="https://www.credly.com/badges/7e97b96b-3d3e-49ef-85b5-53cd30e3604f/public_url" target="_blank" rel="noopener">
+    <img src="aws-academy-graduate-cloud-foundations-training-bad.png" height="110" alt="AWS Academy Graduate - Cloud Foundations" />
+  </a>
+  <a href="https://www.credly.com/badges/8c055e7c-7c8c-4ee8-a382-becdeafce754/public_url" target="_blank" rel="noopener">
+    <img src="aws-academy-graduate-cloud-architecting-training-ba.png" height="110" alt="AWS Academy Graduate - Cloud Architecting" />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://pacman.abozanona.me?username=codila125" alt="pacman contribution game" />
+</div>
